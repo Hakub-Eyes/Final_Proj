@@ -1,0 +1,60 @@
+body{
+    background-image: url(ocean-2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+h1{
+    border: solid;
+    border-style: 1px black;
+    background-color: lightblue;
+    text-align: center;
+}
+h3{
+    border: solid;
+    border-style: 1px black;
+    background-color: lightblue;
+    text-align: center;
+}
+p.p1{
+    border: solid;
+    border-style: 1px black;
+    background-color: lightblue;
+    text-align: center;
+}
+p.p2{
+    border: solid;
+    border-style: 1px black;
+    background-color: lightblue;
+    text-align: center;
+}
+p.p3{
+    border: solid;
+    border-style: 1px black;
+    background-color: lightblue;
+    text-align: center;
+    width: 950px;
+    height: 90px;
+    position: fixed;
+    bottom: 560px;
+}
+p.p4{
+    border: solid;
+    border-style: 1px black;
+    background-color: lightblue;
+    text-align: center;
+    width: 950px;
+    position: fixed;
+    left: 960px;
+    bottom: 560px;
+}
+p.p5{
+    border: solid;
+    border-style: 1px black;
+    background-color: lightblue;
+    text-align: center;
+    position: fixed;
+    bottom: 500px;
+    left: 860px;
+}
